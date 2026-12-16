@@ -3,13 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rishabh Prajapati | Backend Architect</title>
+    <title>Rishabh Prajapati | Backend Developer – Node.js &amp; TypeScript</title>
+    <meta name="description" content="Rishabh Prajapati is a backend developer in Ahmedabad, India, building scalable Node.js, TypeScript and GraphQL APIs and AI-powered data pipelines. View his work and projects.">
+    <meta name="author" content="Rishabh Prajapati">
+    <link rel="canonical" href="https://YOUR-DOMAIN.com/">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#020617">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3ERP%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Rishabh Prajapati">
+    <meta property="og:title" content="Rishabh Prajapati | Backend Developer – Node.js &amp; TypeScript">
+    <meta property="og:description" content="Backend developer in Ahmedabad building scalable Node.js, TypeScript and GraphQL APIs and AI-powered data pipelines.">
+    <meta property="og:url" content="https://YOUR-DOMAIN.com/">
+    <meta property="og:image" content="https://YOUR-DOMAIN.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Rishabh Prajapati – Backend Developer">
+    <meta property="og:locale" content="en_IN">
+    <meta property="profile:first_name" content="Rishabh">
+    <meta property="profile:last_name" content="Prajapati">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rishabh Prajapati | Backend Developer – Node.js &amp; TypeScript">
+    <meta name="twitter:description" content="Backend developer in Ahmedabad building scalable Node.js, TypeScript and GraphQL APIs and AI-powered data pipelines.">
+    <meta name="twitter:image" content="https://YOUR-DOMAIN.com/og-image.jpg">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://YOUR-DOMAIN.com/#website",
+          "url": "https://YOUR-DOMAIN.com/",
+          "name": "Rishabh Prajapati",
+          "alternateName": ["Rishabh Prajapati Portfolio", "Prajapati Rishabh"],
+          "inLanguage": "en",
+          "publisher": { "@id": "https://YOUR-DOMAIN.com/#person" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://YOUR-DOMAIN.com/#profile",
+          "url": "https://YOUR-DOMAIN.com/",
+          "name": "Rishabh Prajapati | Backend Developer",
+          "isPartOf": { "@id": "https://YOUR-DOMAIN.com/#website" },
+          "mainEntity": { "@id": "https://YOUR-DOMAIN.com/#person" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://YOUR-DOMAIN.com/#person",
+          "name": "Rishabh Prajapati",
+          "givenName": "Rishabh",
+          "familyName": "Prajapati",
+          "alternateName": ["Prajapati Rishabh", "Prajapati, Rishabh", "r3habb99"],
+          "url": "https://YOUR-DOMAIN.com/",
+          "image": "https://YOUR-DOMAIN.com/og-image.jpg",
+          "jobTitle": "Backend Developer",
+          "description": "Backend developer building scalable Node.js, TypeScript and GraphQL APIs and AI-powered data pipelines.",
+          "email": "mailto:rishabhprajapati53@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Ahmedabad",
+            "addressRegion": "Gujarat",
+            "addressCountry": "IN"
+          },
+          "knowsAbout": ["Node.js", "TypeScript", "GraphQL", "REST APIs", "PostgreSQL", "Microservices", "Retrieval-Augmented Generation"],
+          "sameAs": [
+            "https://github.com/r3habb99",
+            "https://www.linkedin.com/in/rishabh-prajapati"
+          ]
+        }
+      ]
+    }
+    </script>
+
     <!-- Inter Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         :root {
@@ -88,9 +166,9 @@
 <body class="selection:bg-blue-500/30">
 
     <!-- Navbar -->
-    <nav class="fixed top-0 w-full z-50 bg-glass border-b border-slate-800">
+    <nav aria-label="Primary" class="fixed top-0 w-full z-50 bg-glass border-b border-slate-800">
         <div class="max-w-6xl mx-auto px-4 h-16 flex justify-between items-center">
-            <span class="text-xl font-bold text-gradient">RP.dev</span>
+            <a href="#home" class="text-xl font-bold text-gradient" aria-label="Rishabh Prajapati – home">RP.dev</a>
             
             <div class="hidden md:flex space-x-8">
                 <a href="#home" class="text-sm font-medium hover:text-blue-400 transition-colors">Home</a>
@@ -100,7 +178,7 @@
                 <a href="#github" class="text-sm font-medium hover:text-blue-400 transition-colors">GitHub</a>
             </div>
 
-            <button class="md:hidden text-slate-200" id="menu-btn">
+            <button class="md:hidden text-slate-200" id="menu-btn" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false">
                 <i data-lucide="menu"></i>
             </button>
         </div>
@@ -115,6 +193,7 @@
         </div>
     </nav>
 
+    <main>
     <!-- Hero Section -->
     <section id="home" class="pt-32 pb-20 px-4">
         <div class="max-w-4xl mx-auto text-center">
@@ -122,16 +201,17 @@
                 <i data-lucide="sparkles" class="w-4 h-4"></i> Leveraging Efficient AI Models for Automation
             </div>
             <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight leading-tight">
+                <span class="block text-xl md:text-2xl text-blue-400 font-semibold tracking-normal mb-4">Rishabh Prajapati &middot; Backend Developer</span>
                 Building the <span class="text-blue-500">Backbone</span> of Intelligence.
             </h1>
             <p class="text-xl md:text-2xl text-slate-400 mb-8 max-w-2xl mx-auto leading-relaxed">
-                I'm <span class="text-slate-100 font-semibold">Rishabh</span>, a Backend Developer crafting <span class="text-blue-400">scalable systems</span> and <span class="text-indigo-400">AI-powered pipelines</span>.
+                I'm <span class="text-slate-100 font-semibold">Rishabh Prajapati</span>, a Backend Developer in Ahmedabad, India, crafting <span class="text-blue-400">scalable systems</span> and <span class="text-indigo-400">AI-powered pipelines</span>.
             </p>
             <div class="flex flex-wrap justify-center gap-4">
                 <a href="#experience" class="px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-xl transition-all shadow-lg shadow-blue-500/25">
                     View Work
                 </a>
-                <a href="https://github.com/r3habb99" target="_blank" class="px-8 py-3 bg-slate-800/50 hover:bg-slate-800 text-white font-semibold rounded-xl transition-all border border-slate-700 flex items-center gap-2">
+                <a href="https://github.com/r3habb99" target="_blank" rel="me noopener noreferrer" class="px-8 py-3 bg-slate-800/50 hover:bg-slate-800 text-white font-semibold rounded-xl transition-all border border-slate-700 flex items-center gap-2">
                     <i data-lucide="github" class="w-5 h-5"></i> GitHub
                 </a>
             </div>
@@ -303,15 +383,17 @@
             <h2 class="text-4xl font-bold text-white mb-10 tracking-tight">Let's build the next generation of APIs.</h2>
             <div class="flex flex-wrap justify-center gap-6">
                 <a href="mailto:rishabhprajapati53@gmail.com" class="bg-white text-blue-600 px-10 py-4 rounded-2xl font-bold hover:bg-slate-50 transition-all shadow-xl">Contact Me</a>
-                <a href="https://linkedin.com/in/rishabh-prajapati" target="_blank" class="bg-blue-700 text-white px-10 py-4 rounded-2xl font-bold hover:bg-blue-800 transition-all shadow-xl flex items-center gap-2">
+                <a href="https://www.linkedin.com/in/rishabh-prajapati" target="_blank" rel="me noopener noreferrer" class="bg-blue-700 text-white px-10 py-4 rounded-2xl font-bold hover:bg-blue-800 transition-all shadow-xl flex items-center gap-2">
                     <i data-lucide="linkedin"></i> LinkedIn
                 </a>
             </div>
         </div>
     </section>
 
+    </main>
+
     <footer class="py-12 text-center text-slate-500 border-t border-slate-900">
-        <p class="text-xs font-medium tracking-widest uppercase">© <span id="year"></span> Rishabh Prajapati — Backend Architect</p>
+        <p class="text-xs font-medium tracking-widest uppercase">© <span id="year"></span> Rishabh Prajapati — Backend Developer, Ahmedabad</p>
     </footer>
 
     <script>
@@ -323,6 +405,7 @@
         const mobileMenu = document.getElementById('mobile-menu');
         menuBtn.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
+            menuBtn.setAttribute('aria-expanded', String(!mobileMenu.classList.contains('hidden')));
         });
 
         // Set Current Year
@@ -340,7 +423,7 @@
                 if (Array.isArray(data)) {
                     const filteredRepos = data.filter(repo => !repo.fork).slice(0, 4);
                     container.innerHTML = filteredRepos.map(repo => `
-                        <a href="${repo.html_url}" target="_blank" class="p-6 bg-slate-900/50 border border-slate-800 rounded-[2rem] hover:border-blue-500/40 transition-all text-left group">
+                        <a href="${repo.html_url}" target="_blank" rel="me noopener noreferrer" class="p-6 bg-slate-900/50 border border-slate-800 rounded-[2rem] hover:border-blue-500/40 transition-all text-left group">
                             <h4 class="text-white font-bold mb-2 group-hover:text-blue-400 transition-colors flex items-center gap-2">
                                 <i data-lucide="file-text" class="w-4 h-4"></i> ${repo.name}
                             </h4>
