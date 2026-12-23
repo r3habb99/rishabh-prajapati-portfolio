@@ -1,7 +1,0 @@
-
-Robots
- · TXT
-User-agent: *
-Allow: /
- 
-Sitemap: https://r3habb99.github.io/rishabh-prajapati-portfolio/sitemap.xml
