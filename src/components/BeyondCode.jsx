@@ -22,7 +22,7 @@ export default function BeyondCode() {
             <span className="text-gradient">Creator Life</span>
           </h2>
           <p className="text-slate-400 leading-relaxed">
-            When I step away from architecting backend APIs and AI pipelines, I
+            When I step away from building AI agentic workflows and scalable APIs, I
             switch gears into gaming, live streams, and short-form content.
             Check out my latest videos, gameplay highlights, and clips across
             YouTube and Instagram.

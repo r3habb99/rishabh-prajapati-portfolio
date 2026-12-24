@@ -10,7 +10,7 @@ export default function Hero() {
         </div>
         <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight leading-tight">
           <span className="block text-xl md:text-2xl text-blue-400 font-semibold tracking-normal mb-4">
-            Rishabh Prajapati &middot; Backend Developer
+            Rishabh Prajapati &middot; Software Developer
           </span>
           Building the <span className="text-blue-500">Backbone</span> of
           Intelligence.
@@ -20,7 +20,7 @@ export default function Hero() {
           <span className="text-slate-100 font-semibold">
             Rishabh Prajapati
           </span>
-          , a Backend Developer in Ahmedabad, India, crafting{" "}
+          , an Software Developer in Ahmedabad, India, crafting{" "}
           <span className="text-blue-400">scalable systems</span> and{" "}
           <span className="text-indigo-400">AI-powered pipelines</span>.
         </p>

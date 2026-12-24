@@ -18,7 +18,7 @@ const HIGHLIGHTS = [
   {
     icon: Zap,
     iconColor: "text-emerald-400",
-    title: "Scalable Backends",
+    title: "Agentic Architectures",
     description:
       "Building Node.js microservices capable of handling high-throughput data processing and complex API integrations.",
   },
